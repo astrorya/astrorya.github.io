@@ -2472,3 +2472,258 @@ input, select, textarea {
 .navbar ul ul li a:hover {
 	background-color: #eeeeee;
 }
+
+/* Keyboard access to desktop dropdowns */
+.navbar li:focus-within ul {
+	display: block;
+}
+
+/* Index hero text */
+.hero-title {
+	font-size: 90px;
+}
+
+.hero-subtitle {
+	font-size: 30px;
+}
+
+/* Media that should never be wider than the page */
+video.fit-video {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	height: auto;
+	margin: 0 auto 2em auto;
+}
+
+/* Astrophotography page feature image */
+.construction-notice {
+	font-size: 2.5em;
+	line-height: 1.2;
+	text-align: center;
+	margin: 1em 1em 0.75em 1em;
+}
+
+.photo-feature {
+	max-width: 1200px;
+	margin: 0 auto 3em auto;
+	padding: 0 2em;
+	text-align: center;
+}
+
+	.photo-feature img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
+	.photo-feature .desc {
+		padding: 1em 0 0 0;
+	}
+
+/* Mobile nav toggle (added by main.js) */
+#nav-toggle {
+	display: none;
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 3em;
+	height: 3em;
+	padding: 0;
+	margin: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+	font-size: inherit;
+	line-height: normal;
+	cursor: pointer;
+	-webkit-tap-highlight-color: transparent;
+}
+
+	#nav-toggle span,
+	#nav-toggle span:before,
+	#nav-toggle span:after {
+		position: absolute;
+		left: 50%;
+		width: 1.25em;
+		height: 2px;
+		margin-left: -0.625em;
+		background: #39454b;
+		border-radius: 1px;
+		transition: transform 0.2s ease, background-color 0.2s ease;
+	}
+
+	#nav-toggle span {
+		top: 50%;
+		margin-top: -1px;
+	}
+
+		#nav-toggle span:before,
+		#nav-toggle span:after {
+			content: '';
+			left: 0;
+			margin-left: 0;
+		}
+
+		#nav-toggle span:before {
+			top: -6px;
+		}
+
+		#nav-toggle span:after {
+			top: 6px;
+		}
+
+	body.nav-open #nav-toggle span {
+		background: transparent;
+	}
+
+		body.nav-open #nav-toggle span:before {
+			transform: translateY(6px) rotate(45deg);
+		}
+
+		body.nav-open #nav-toggle span:after {
+			transform: translateY(-6px) rotate(-45deg);
+		}
+
+/* Tablets and phones */
+@media screen and (max-width: 1000px) {
+
+	#nav-toggle {
+		display: block;
+	}
+
+	#header nav {
+		display: none;
+		position: absolute;
+		top: 100%;
+		left: 0;
+		right: 0;
+		height: auto;
+		max-height: calc(100vh - 3em);
+		overflow-y: auto;
+		-webkit-overflow-scrolling: touch;
+		line-height: 1.5;
+		text-align: left;
+		background: #ffffff;
+		box-shadow: 0 0.35em 0.75em 0 rgba(0, 0, 0, 0.15);
+	}
+
+	body.nav-open #header nav {
+		display: block;
+	}
+
+	.navbar ul,
+	.navbar li {
+		height: auto;
+	}
+
+	#header nav ul li {
+		display: block;
+	}
+
+		#header nav ul li a {
+			height: auto;
+			line-height: 1.5;
+			padding: 0.85em 1.5em;
+			border-top: solid 1px #eeeeee;
+		}
+
+	/* Submenus are always expanded on touch screens instead of relying on hover. */
+	.navbar ul ul,
+	.navbar li:hover ul {
+		position: static;
+		display: block;
+		width: auto;
+		padding: 0;
+		text-align: left;
+	}
+
+		#header nav ul ul li a {
+			padding-left: 3em;
+			font-size: 0.9em;
+			color: #717981;
+		}
+
+	.hero-title {
+		font-size: 4.5em;
+	}
+
+	.hero-subtitle {
+		font-size: 1.5em;
+	}
+
+}
+
+/* Phones */
+@media screen and (max-width: 736px) {
+
+	#nav-toggle {
+		width: 2.5em;
+		height: 2.5em;
+	}
+
+	#header nav {
+		max-height: calc(100vh - 2.5em);
+	}
+
+	/* Keep the centered name clear of the menu button. */
+	#header h1 {
+		padding: 0 2.5em;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	.hero-title {
+		font-size: 3.5em;
+		line-height: 1.1;
+	}
+
+	.hero-subtitle {
+		font-size: 1.2em;
+		line-height: 1.5;
+	}
+
+	/* The 3em side padding on text blocks leaves too narrow a column on phones. */
+	p, ul, ol, dl, table {
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.image2.main {
+		padding: 0;
+	}
+
+	#main .inner,
+	#presentations .inner {
+		padding-left: 1em;
+		padding-right: 1em;
+	}
+
+		#main .inner h2,
+		#presentations .inner h2 {
+			padding-left: 0;
+		}
+
+	.construction-notice {
+		font-size: 1.6em;
+	}
+
+	.photo-feature {
+		padding: 0 1em;
+	}
+
+	.main.style1 h2 {
+		font-size: 2.5em;
+	}
+
+	#research h3 {
+		margin-left: 0 !important;
+	}
+
+	#research p a {
+		margin-left: 0 !important;
+	}
+
+}

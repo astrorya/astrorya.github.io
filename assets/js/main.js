@@ -43,6 +43,47 @@
 
 		}
 
+	// Mobile nav.
+		var $nav = $header.children('nav');
+
+		if ($nav.length > 0) {
+
+			var $navToggle = $('<button type="button" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="header-nav"><span></span></button>')
+				.appendTo($header);
+
+			$nav.attr('id', 'header-nav');
+
+			var setNav = function(open) {
+				$body.toggleClass('nav-open', open);
+				$navToggle.attr('aria-expanded', open ? 'true' : 'false');
+			};
+
+			$navToggle.on('click', function(event) {
+				event.stopPropagation();
+				setNav(!$body.hasClass('nav-open'));
+			});
+
+			// Close on link tap, outside tap, Escape, or when widening past the mobile breakpoint.
+				$nav.on('click', 'a', function() {
+					setNav(false);
+				});
+
+				$(document).on('click touchstart', function(event) {
+					if ($body.hasClass('nav-open') && !$(event.target).closest('#header').length)
+						setNav(false);
+				});
+
+				$(document).on('keydown', function(event) {
+					if (event.key === 'Escape')
+						setNav(false);
+				});
+
+				breakpoints.on('>medium', function() {
+					setNav(false);
+				});
+
+		}
+
 	// Fix: IE flexbox fix.
 		if (browser.name == 'ie') {
 
