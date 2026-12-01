@@ -5,30 +5,17 @@
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
 <html>
-    <!-- <style>
-        div.gallery {
-        margin: 5px;
-        border: 1px solid #ccc;
-        float: left;
-        width: 1200px;
-        }
-
-        div.gallery:hover {
-        border: 1px solid #777;
-        }
-
-        div.gallery img {
-        width: 100%;
-        height: auto;
-        }
-
-        div.desc {
-        padding: 15px;
-        text-align: center;
-        }
-    </style> -->
 	<head>
-		<title>Astrophotography Gallery</title>
+		<!-- Google tag (gtag.js) -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-QTHGJQB20J"></script>
+		<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-QTHGJQB20J');
+		</script>
+
+		<title>Astrophotography | Ryan Walker</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -36,23 +23,23 @@
 	</head>
 	<body class="is-preload">
 
- 		<!-- new header -->
+		<!-- Header -->
 			<header id="header">
 				<h1>Ryan Walker</h1>
 				<nav class="navbar">
 					<ul>
 						<li><a href="index.html#intro">Home</a></li>
 						<li><a href="index.html#one">Who I Am</a></li>
-
 						<li>
 							<a href="research.html">Research</a>
 							<ul>
-								<li><a href="BCG_ML_SPT.html">Machine Learning</a></li>
-								<li><a href="lensing.html">Gravitational Lensing</a></li>
-								<li><a href="photz.html">Photometric Redshifts</a></li>
-								<li><a href="xraylightcurves.html">X-ray Light Curves</a></li>
-								<li><a href="trojans.html">Asteroid Stability</a></li>
+								<li><a href="deblending.html">Deblending Galaxies</a></li>
+								<li><a href="BCG_ML_SPT.html">ML with Galaxy Clusters</a></li>
 								<li><a href="solar.html">Solar Imaging</a></li>
+								<li><a href="photz.html">Photometric Redshifts</a></li>
+								<li><a href="trojans.html">Asteroid Stability</a></li>
+								<li><a href="lensing.html">Gravitational Lensing</a></li>
+								<li><a href="xraylightcurves.html">X-ray Light Curves</a></li>
 							</ul>
 						</li>
 						<li>
@@ -65,42 +52,1153 @@
 					</ul>
 				</nav>
 			</header>
-			<p class="construction-notice"><strong>This site is still heavily under construction!</strong></p>
-            <div class="photo-feature">
-                <a target="_blank" href="images/astro/New_M31.jpg">
-                    <img src="images/astro/New_M31.jpg" alt="The Andromeda Galaxy (M31)" width="1200" height="800">
-                </a>
-                <div class="desc">Approximately 4 and a half hours of exposure on M31 at 135mm.</div>
-            </div>
-		<!-- Contact -->
-		<section id="contact" class="main style3 secondary">
-			<div class="content">
-				<header>
-					<h2>Contact me!</h2>
-					<p>Feel free to contact me with any inquires you may have and <br> I will do my best to respond in a timely manner. <br>
-						<a style="color:green" href="mailto:astrorya@umich.edu">Click here to send me an email.</a> <br>
-						In case the link doesn't work, my email is <strong>astrorya (at) umich (dot) edu</strong>.
-					</p>
-				</header>
+
+		<section class="astro-gallery">
+			<header class="astro-gallery-header">
+				<h1>Astrophotography Gallery</h1>
+				<p>Click any photo to see it larger, with the full story and the details of how it was taken.</p>
+			</header>
+
+			<!--
+				GALLERY ENTRY TEMPLATE
+				- One <article class="astro-entry"> per object. Its title + caption describe the object.
+				- Inside <div class="astro-photos">, add one <figure class="astro-photo"> per photo of that object.
+				  The first photo is shown on the card; with 2+ photos the card is drawn as a stack.
+				- In each figure: the link href is the full-resolution image, the img src is the small thumbnail
+				  in images/astro/thumbs/ (make one with: magick FULL -resize "800x800^>" -quality 82 THUMB), <figcaption> is an optional short note
+				  about that particular photo, and <aside class="astro-specs"> holds that photo's specs.
+				- Spec rows are <dt>label</dt><dd>value</dd> pairs: delete or add as needed. Rows left as
+				  &mdash; are hidden automatically.
+			-->
+
+			<div class="astro-grid">
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/newest_andro_highres.png" target="_blank"><img src="images/astro/thumbs/newest_andro_highres.jpg" alt="The Andromeda Galaxy (M31)" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>~8 hours</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro (guiding);</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Pixinsight;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Andromeda Galaxy (M31)</h2>
+						<p>My favorite image I've taken and the image I've spent the most time on. M31 is joined by M32, a compact galaxy found near the core of M31, and M110, an irregular galaxy found just below M31.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/M33.jpg" target="_blank"><img src="images/astro/thumbs/M33.jpg" alt="The Triangulum Galaxy (M33)" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>Astronomik CLS</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Adobe Photoshop</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Triangulum Galaxy (M33)</h2>
+						<p>A summer target, found near the summer triangle, M33 is on the cusp of naked eye detection. As a result, it makes for a pretty picture.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/M51.jpg" target="_blank"><img src="images/astro/thumbs/M51.jpg" alt="The Whirlpool Galaxy (M51)" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Adobe Photoshop</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Whirlpool Galaxy (M51)</h2>
+						<p>M51 is always a popular target for astrophotographers thanks to it actively merging with its companion galaxy, NGC5195. The difference in evolutionary states of the two galaxies makes for a striking ensemble of colors.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Old_Bodes.jpg" target="_blank"><img src="images/astro/thumbs/Old_Bodes.jpg" alt="Bode's Galaxy (M81) and the Cigar Galaxy (M82)" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>Astronomik CLS</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Adobe Photoshop</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Bode's Galaxy (M81) and the Cigar Galaxy (M82)</h2>
+						<p>Bode's Galaxy (M81) and the Cigar Galaxy (M82) make great targets for astrophotographers given their unique colors and distinct shapes. In fact, M82 is my favorite galaxy due to its hydrogen alpha jets.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/NGC5033.jpg" target="_blank"><img src="images/astro/thumbs/NGC5033.jpg" alt="NGC 5033" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>1.3m McGraw-Hill Telescope</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>MDM Observatory, Arizona</dd>
+									<dt>Date</dt><dd>May 2023</dd>
+									<dt>Processing</dt><dd>Pixinsight</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>NGC 5033</h2>
+						<p>This data was taken as part of the project I worked on at Kitt Peak National Observatory. I made sure we included a pretty galaxy to image with the telescope as one of our targets...</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Markarians_Chain.jpg" target="_blank"><img src="images/astro/thumbs/Markarians_Chain.jpg" alt="Markarian's Chain" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Adobe Photoshop</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Markarian's Chain</h2>
+						<p>Markarian's Chain is a string of galaxies that are gravitationally bound together. The galaxies are quite small for the focal length I imaged them at, but I still wanted to catch it.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/M45.jpg" target="_blank"><img src="images/astro/thumbs/M45.jpg" alt="The Pleiades (M45)" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Adobe Photoshop</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Pleiades (M45)</h2>
+						<p>Subaru. Figure it out.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Orion_Zoomed.jpg" target="_blank"><img src="images/astro/thumbs/Orion_Zoomed.jpg" alt="Close-up of the Orion Nebula" loading="lazy" /></a>
+						<figcaption>Close-up of the Orion Nebula</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Orion_Runningman_Flame_Horsehead.jpg" target="_blank"><img src="images/astro/thumbs/Orion_Runningman_Flame_Horsehead.jpg" alt="Widefield Orion, Running Man, Flame, and Horsehead Nebulae" loading="lazy" /></a>
+						<figcaption>Widefield Orion, Running Man, Flame, and Horsehead Nebulae</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2 and another, wider lens (nifty 50mm maybe)</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Adobe Photoshop</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Orion Nebula (M42) and Surroundings</h2>
+						<p>A closeup and widefield view of the Orion Nebula and friends. The close-up Orion image is a composite HDR image consisting of many stacked, low-exposure time exposures aligned with the higher-exposure time exposures.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/horsehead.jpg" target="_blank"><img src="images/astro/thumbs/horsehead.jpg" alt="The Horsehead and Flame Nebulae" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Samyang 135mm f/2</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Adobe Photoshop</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Horsehead and Flame Nebulae</h2>
+						<p>Orion's belt shines bright with diffraction spikes here thanks to the aperture blades of the Samyang 135mm f/2.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Eagle_Omega.jpg" target="_blank"><img src="images/astro/thumbs/Eagle_Omega.jpg" alt="The Eagle (M16) and Omega (M17) Nebulae" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>Unmodded Canon T7i</dd>
+									<dt>Lens / telescope</dt><dd>Stock 18-55mm f/3.5-5.6</dd>
+									<dt>Mount</dt><dd>iOptron Skyguider Pro</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>MDM Observatory, Arizona</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>Pixinsight</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Eagle (M16) and Omega (M17) Nebulae</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/NorthAmerican_Pelican.jpg" target="_blank"><img src="images/astro/thumbs/NorthAmerican_Pelican.jpg" alt="The North America and Pelican Nebulae" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The North America and Pelican Nebulae</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Cyg.jpg" target="_blank"><img src="images/astro/thumbs/Cyg.jpg" alt="Cygnus" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Starless_Cyg.jpg" target="_blank"><img src="images/astro/thumbs/Starless_Cyg.jpg" alt="Starless version" loading="lazy" /></a>
+						<figcaption>Starless version</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Cygnus</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Rho.jpg" target="_blank"><img src="images/astro/thumbs/Rho.jpg" alt="The Rho Ophiuchi Cloud Complex" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Rho Ophiuchi Cloud Complex</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Ring.jpg" target="_blank"><img src="images/astro/thumbs/Ring.jpg" alt="The Ring Nebula (M57)" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Ring Nebula (M57)</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Milkyway1.jpg" target="_blank"><img src="images/astro/thumbs/Milkyway1.jpg" alt="The Milky Way" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Milkyway2.jpg" target="_blank"><img src="images/astro/thumbs/Milkyway2.jpg" alt="The Milky Way" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/single_MW_exposure.jpg" target="_blank"><img src="images/astro/thumbs/single_MW_exposure.jpg" alt="The Milky Way Galaxy with a landscape (single exposure)" loading="lazy" /></a>
+						<figcaption>The Milky Way Galaxy with a landscape (single exposure)</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Milky Way</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Dark_Lake_Hudson.JPG" target="_blank"><img src="images/astro/thumbs/Dark_Lake_Hudson.jpg" alt="Lake Hudson" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>May 30, 2021</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Light_Lake_Hudson.JPG" target="_blank"><img src="images/astro/thumbs/Light_Lake_Hudson.jpg" alt="Lake Hudson" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>May 30, 2021</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Lake Hudson</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/OrionConst_Moon.jpg" target="_blank"><img src="images/astro/thumbs/OrionConst_Moon.jpg" alt="Orion and the Moon" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Orion and the Moon</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Bright_Neowise.jpeg" target="_blank"><img src="images/astro/thumbs/Bright_Neowise.jpg" alt="Comet NEOWISE" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Neowise_Zoomed.jpg" target="_blank"><img src="images/astro/thumbs/Neowise_Zoomed.jpg" alt="Close-up" loading="lazy" /></a>
+						<figcaption>Close-up</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Neowise_Clouds.jpg" target="_blank"><img src="images/astro/thumbs/Neowise_Clouds.jpg" alt="Through the clouds" loading="lazy" /></a>
+						<figcaption>Through the clouds</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Comet NEOWISE</h2>
+						<p>Comet NEOWISE was a naked eye comet briefly before diving back into the dark side of the solar system. I had the chance to see it with my eyes! The first and second images faintly catche the ion tail along with the dust tail.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Meteor_Aurora.png" target="_blank"><img src="images/astro/thumbs/Meteor_Aurora.jpg" alt="The Aurora Borealis and a shooting star over Lake Huron" loading="lazy" /></a>
+						<figcaption>The Aurora Borealis and a shooting star over Lake Huron</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/AuroraGif.gif" target="_blank"><img src="images/astro/thumbs/AuroraGif.jpg" alt="Time-lapse" loading="lazy" /></a>
+						<figcaption>Time-lapse</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Aurora Borealis</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0482.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0482.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0483.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0483.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0485.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0485.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0486.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0486.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0491.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0491.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>5 s (single exposure)</dd>
+									<dt>Sub-exposures</dt><dd>ISO 3200</dd>
+									<dt>Camera</dt><dd>Canon EOS Rebel T7i</dd>
+									<dt>Lens / telescope</dt><dd>18mm at f/4</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>May 10, 2024</dd>
+									<dt>Processing</dt><dd>Adobe Lightroom</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0503.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0503.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0504.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0504.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0505.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0505.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0506.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0506.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/_MG_0721.jpg" target="_blank"><img src="images/astro/thumbs/_MG_0721.jpg" alt="Night of May 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Night of May 10, 2024</h2>
+						<p>G4/G5 geomagnetic storm as seen from the thumb of Michigan over Lake Huron.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/20241010_205244.jpg" target="_blank"><img src="images/astro/thumbs/20241010_205244.jpg" alt="Night of October 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>1/2 s (single exposure)</dd>
+									<dt>Sub-exposures</dt><dd>f/1.7, ISO 3200</dd>
+									<dt>Camera</dt><dd>Samsung Galaxy S24 Ultra (main camera)</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>October 10, 2024</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/20241010_205322.jpg" target="_blank"><img src="images/astro/thumbs/20241010_205322.jpg" alt="Night of October 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>1/2 s (single exposure)</dd>
+									<dt>Sub-exposures</dt><dd>f/1.7, ISO 3200</dd>
+									<dt>Camera</dt><dd>Samsung Galaxy S24 Ultra (main camera)</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>October 10, 2024</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/20241010_205619.jpg" target="_blank"><img src="images/astro/thumbs/20241010_205619.jpg" alt="Edited" loading="lazy" /></a>
+						<figcaption>Edited</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>1/2 s (single exposure)</dd>
+									<dt>Sub-exposures</dt><dd>f/1.7, ISO 3200</dd>
+									<dt>Camera</dt><dd>Samsung Galaxy S24 Ultra (main camera)</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>October 10, 2024</dd>
+									<dt>Processing</dt><dd>Adobe Lightroom (Android)</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/20241010_205619(1).jpg" target="_blank"><img src="images/astro/thumbs/20241010_205619(1).jpg" alt="Unedited" loading="lazy" /></a>
+						<figcaption>Unedited</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>1/2 s (single exposure)</dd>
+									<dt>Sub-exposures</dt><dd>f/1.7, ISO 3200</dd>
+									<dt>Camera</dt><dd>Samsung Galaxy S24 Ultra (main camera)</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>October 10, 2024</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/20241010_210553.jpg" target="_blank"><img src="images/astro/thumbs/20241010_210553.jpg" alt="Night of October 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>1/4 s (single exposure)</dd>
+									<dt>Sub-exposures</dt><dd>f/1.7, ISO 4000</dd>
+									<dt>Camera</dt><dd>Samsung Galaxy S24 Ultra (main camera)</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>October 10, 2024</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/20241010_210610.jpg" target="_blank"><img src="images/astro/thumbs/20241010_210610.jpg" alt="Night of October 10, 2024" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>1/2 s (single exposure)</dd>
+									<dt>Sub-exposures</dt><dd>f/2.2, ISO 1250</dd>
+									<dt>Camera</dt><dd>Samsung Galaxy S24 Ultra (ultra-wide camera)</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>October 10, 2024</dd>
+									<dt>Processing</dt><dd>Adobe Lightroom (Android)</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>Night of October 10, 2024</h2>
+						<p>G4/G5 geomagnetic storm as seen from Northern Illinois.</p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Cloudy_Moon.jpg" target="_blank"><img src="images/astro/thumbs/Cloudy_Moon.jpg" alt="Through the clouds" loading="lazy" /></a>
+						<figcaption>Through the clouds</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Moon</h2>
+						<p></p>
+					</div>
+				</div>
+			</article>
+
+			<article class="astro-entry">
+				<div class="astro-photos">
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Sun.png" target="_blank"><img src="images/astro/thumbs/Sun.jpg" alt="The Sun" loading="lazy" /></a>
+						<figcaption></figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+					<figure class="astro-photo">
+						<a class="astro-image" href="images/astro/full/Annular_Sun.jpg" target="_blank"><img src="images/astro/thumbs/Annular_Sun.jpg" alt="The 2023 annular solar eclipse" loading="lazy" /></a>
+						<figcaption>The 2023 annular solar eclipse</figcaption>
+						<aside class="astro-specs">
+							<h3>Image details</h3>
+							<dl>
+									<dt>Total exposure</dt><dd>&mdash;</dd>
+									<dt>Sub-exposures</dt><dd>&mdash;</dd>
+									<dt>Camera</dt><dd>&mdash;</dd>
+									<dt>Lens / telescope</dt><dd>&mdash;</dd>
+									<dt>Mount</dt><dd>&mdash;</dd>
+									<dt>Filters</dt><dd>&mdash;</dd>
+									<dt>Location</dt><dd>&mdash;</dd>
+									<dt>Date</dt><dd>&mdash;</dd>
+									<dt>Processing</dt><dd>&mdash;</dd>
+							</dl>
+						</aside>
+					</figure>
+				</div>
+				<div class="astro-info">
+					<div class="astro-caption">
+						<h2>The Sun</h2>
+						<p>Images taken as part of my experience working with the DEB Initiative group. A regular image of the Sun on a nice day and the 2023 annular solar eclipse.</p>
+					</div>
+				</div>
+			</article>
 			</div>
 		</section>
 
+
+		<!-- Full-size viewer (filled in by assets/js/astro-gallery.js) -->
+		<dialog class="astro-viewer" aria-label="Photo viewer">
+			<div class="astro-viewer-image">
+				<span class="astro-viewer-counter"></span>
+				<button type="button" class="astro-viewer-close" aria-label="Close">&#10005;</button>
+				<button type="button" class="astro-viewer-prev" aria-label="Previous photo">&#8249;</button>
+				<button type="button" class="astro-viewer-next" aria-label="Next photo">&#8250;</button>
+				<img alt="" />
+			</div>
+			<div class="astro-viewer-strip"></div>
+			<div class="astro-viewer-info"></div>
+		</dialog>
+
+		<!-- Contact -->
+			<section id="contact" class="main style3 secondary">
+				<div class="content">
+					<header>
+						<h2>Contact me!</h2>
+						<p>Feel free to contact me with any inquiries you may have and <br> I will do my best to respond in a timely manner. <br>
+							<a style="color:green" href="mailto:astrorya@umich.edu">Click here to send me an email.</a> <br>
+							In case the link doesn't work, my email is <strong>astrorya (at) umich (dot) edu</strong>.
+						</p>
+					</header>
+				</div>
+			</section>
+
 		<!-- Footer -->
-		<footer id="footer">
+			<footer id="footer">
 
-			<!-- Icons -->
-				<ul class="icons">
-					<li><a href="https://www.instagram.com/astrorya/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-					<li><a href="https://www.linkedin.com/in/astrorya" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-					<li><a href="https://orcid.org/0000-0001-5424-3698" class="icon brands fa-orcid"><span class="label">ORCiD</span></a></li>
-				</ul>
+				<!-- Icons -->
+					<ul class="icons">
+						<li><a href="https://www.instagram.com/astrorya/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="https://www.linkedin.com/in/astrorya" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a href="https://orcid.org/0000-0001-5424-3698" class="icon brands fa-orcid"><span class="label">ORCiD</span></a></li>
+					</ul>
 
-			<!-- Menu -->
-				<ul class="menu">
-					<li>&copy; Ryan Walker</li><li>Design: <a href="https://html5up.net">HTML5 UP</a><a> (edited)</a></li>
-				</ul>
+				<!-- Menu -->
+					<ul class="menu">
+						<li>&copy; Ryan Walker</li><li>Design: <a href="https://html5up.net">HTML5 UP</a><a> (edited)</a></li>
+					</ul>
 
-		</footer>
+			</footer>
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>
@@ -111,6 +1209,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/astro-gallery.js"></script>
 
 	</body>
 </html>

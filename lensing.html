@@ -6,19 +6,16 @@
 -->
 <html>
 	<head>
-		
 		<!-- Google tag (gtag.js) -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-QTHGJQB20J"></script>
 		<script>
 		window.dataLayer = window.dataLayer || [];
 		function gtag(){dataLayer.push(arguments);}
 		gtag('js', new Date());
-
 		gtag('config', 'G-QTHGJQB20J');
 		</script>
 
-
-		<title>Ryan Walker</title>
+		<title>Gravitational Lensing | Ryan Walker</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -26,23 +23,23 @@
 	</head>
 	<body class="is-preload">
 
-		<!-- new header -->
+		<!-- Header -->
 			<header id="header">
 				<h1>Ryan Walker</h1>
 				<nav class="navbar">
 					<ul>
 						<li><a href="index.html#intro">Home</a></li>
 						<li><a href="index.html#one">Who I Am</a></li>
-
 						<li>
 							<a href="research.html">Research</a>
 							<ul>
-								<li><a href="BCG_ML_SPT.html">Machine Learning</a></li>
-								<li><a href="lensing.html">Gravitational Lensing</a></li>
-								<li><a href="photz.html">Photometric Redshifts</a></li>
-								<li><a href="xraylightcurves.html">X-ray Light Curves</a></li>
-								<li><a href="trojans.html">Asteroid Stability</a></li>
+								<li><a href="deblending.html">Deblending Galaxies</a></li>
+								<li><a href="BCG_ML_SPT.html">ML with Galaxy Clusters</a></li>
 								<li><a href="solar.html">Solar Imaging</a></li>
+								<li><a href="photz.html">Photometric Redshifts</a></li>
+								<li><a href="trojans.html">Asteroid Stability</a></li>
+								<li><a href="lensing.html">Gravitational Lensing</a></li>
+								<li><a href="xraylightcurves.html">X-ray Light Curves</a></li>
 							</ul>
 						</li>
 						<li>
@@ -56,83 +53,119 @@
 				</nav>
 			</header>
 
-			<!-- Main -->
-				<div id="main">
-					<div class="inner">
-						<h2>Gravitational Lensing Research</h2>
-						<span class="image2 main"><img src="images/prettypicture.png" alt="" /></span>
-						<p><strong>Pictured above is RCS 0224-0002.5 C, the subject of most of my work in strong gravitational lensing.</strong></p>
+		<!-- Main -->
+		<section class="research-page">
+			<header class="research-hero">
+				<p class="research-kicker"><a href="research.html">Research</a></p>
+				<h1>Strong gravitational lensing</h1>
+			</header>
 
-						<p>In early 2022, I began learning how to produce strong gravitational lensing models with 
-							<a href="https://sites.google.com/umich.edu/kerens">Professor Keren Sharon</a> at the University of Michigan.
-							I spent my first semester learning the basics, trying new things, practicing with the software, and building an intuition for spotting lensed objects.
-							After thorough practice, I was presented with a galaxy cluster to produce a model for further research of a particularly high redshift, lensed galaxy.
-							The galaxy cluster is RCS 0224-0002.5 C, and it sits at a redshift of z = 0.773, which is approximately 7 billion years after the Big Bang.
-							The main interest in this galaxy cluster is a z = 4.8786 lensed galaxy, approximately 1.2 billion years after the Big Bang. This high redshift galaxy
-							is a Lyman-alpha emitter, which indicates that this galaxy is actively forming stars. My work specifically involved analyzing images of the cluster
-							and lensed objects in order to produce a lensing model to use for studying the properties of the Lyman-alpha emitting galaxy, which
-							gives us the opportunity to peer into early Universe galaxy and star formation. I had the chance to attend the 241st American Astronomical Society (AAS)
-							winter meeting and present a poster on my work for this project. This work led to a 
-							<a style="color:pink" href="https://iopscience.iop.org/article/10.3847/2515-5172/ad79f1" target="_blank"><strong>first-author paper</strong></a> and co-authorship of 
-							<a style="color:pink" href="https://arxiv.org/abs/2312.02336" target="_blank"><strong>another paper</strong></a>. A second co-author paper is still in the works for studying the 
-							Lyman-alpha emitter.
-							<br><br>
-							More recently, I started another project with Professor Sharon with strong gravitational lensing. The goal of this project is to recreate strong
-							gravitational lensing models for new James Webb Space Telescope data of galaxy clusters, as well as update older models using newer Hubble Space 
-							Telescope data in preparation for new James Webb Space Telescope data.
-							<br><br>
-							From collaboration with peers in my research group at the University of Michigan, I have also gained co-authorship of 
-						<a style="color:pink" href="https://ui.adsabs.harvard.edu/abs/2024ApJ...963...44K/abstract"><strong>another paper</strong></a>.
-							<br><br>
-							<a style="font: inherit; font-size: inherit" href="Ryan_Walker_CV.pdf" target="_blank"><strong>Click here to view my full CV.</strong></a>
-							<br><br>
-						</p>
+			<article class="research-card">
+				<figure class="research-media">
+					<a href="images/research/lensing/prettypicture.png" target="_blank"><img src="images/research/lensing/prettypicture.png" alt="The galaxy cluster RCS 0224-0002.5 C" /></a>
+					<figcaption>Pictured above is RCS 0224-0002.5 C, the subject of most of my work in strong gravitational lensing. This data is Hubble Space Telescope data, and the red, green, and blue channels are the F850LP, F814W, and F606W filters, respectively. The lensed galaxy of interest is the greenish arced object towards the top right of the image (the one galaxy appears as 4 separate images, 3 in the upper right and 1 near the spiral foreground galaxy in the bottom left).</figcaption>
+				</figure>
+				<div class="research-body">
+					<div class="research-text">
+							<p class="research-lead">
+								In early 2022, I began learning how to produce strong gravitational lensing models with <a class="research-link"
+								href="https://sites.google.com/umich.edu/kerens" target="_blank" rel="noopener">Professor Keren Sharon</a> at the
+								University of Michigan. I spent my first semester learning the basics, trying new things, practicing with the software,
+								and building an intuition for spotting lensed objects. After thorough practice, I was presented with a galaxy cluster to
+								produce a model for further research of a particularly high redshift, lensed galaxy.
+							</p>
+							<p>
+								The galaxy cluster is RCS 0224-0002.5 C, and it sits at a redshift of z = 0.773, which is approximately 7 billion years
+								after the Big Bang. The main interest in this galaxy cluster is a z = 4.8786 lensed galaxy, approximately 1.2 billion
+								years after the Big Bang. This high redshift galaxy is a Lyman-alpha emitter, which indicates that this galaxy is actively
+								forming stars. My work specifically involved analyzing images of the cluster and lensed objects in order to produce a
+								lensing model to use for studying the properties of the Lyman-alpha emitting galaxy, which gives us the opportunity to
+								peer into early Universe galaxy and star formation.
+							</p>
+							<p>
+								I had the chance to attend the 241st American Astronomical Society (AAS) winter meeting and present a poster on my work
+								for this project. This work led to a <a class="research-link"
+								href="https://iopscience.iop.org/article/10.3847/2515-5172/ad79f1" target="_blank" rel="noopener">first-author paper</a>
+								and co-authorship of <a class="research-link" href="https://arxiv.org/abs/2312.02336" target="_blank"
+								rel="noopener">another paper</a>. A second co-author paper is currently stalled in progress, but we hope to get back to it
+								soon.
+							</p>
+							<p>
+								More recently, I started another project with Professor Sharon with strong gravitational lensing. The goal of this project
+								is to recreate strong gravitational lensing models for new James Webb Space Telescope data of galaxy clusters, as well as
+								update older models using newer Hubble Space Telescope data in preparation for new James Webb Space Telescope data.
+							</p>
+							<p>
+								From collaboration with peers in my research group at the University of Michigan, I have also gained co-authorship of <a
+								class="research-link" href="https://ui.adsabs.harvard.edu/abs/2024ApJ...963...44K/abstract" target="_blank"
+								rel="noopener">another paper</a>.
+							</p>
 					</div>
+						<aside class="astro-specs research-details">
+							<h3>Project details</h3>
+							<dl>
+								<dt>Advisor</dt><dd><a class="research-link" href="https://sites.google.com/umich.edu/kerens" target="_blank" rel="noopener">Prof. Keren Sharon</a></dd>
+								<dt>Institution</dt><dd>University of Michigan</dd>
+								<dt>When</dt><dd>Early 2022 &ndash; September 2024</dd>
+								<dt>Target</dt><dd>Galaxy cluster RCS1 J0224&minus;0002.5 (z = 0.773) and a lensed Lyman-alpha emitter at z = 4.8786</dd>
+								<dt>Data</dt><dd>Hubble Space Telescope imaging; newer projects with JWST</dd>
+								<dt>Tools</dt><dd>Lenstool, GALFIT, Python</dd>
+								<dt>Outcome</dt><dd>Strong lensing model of RCS1 J0224&minus;0002.5 with a 0.32&Prime; image-plane rms</dd>
+							</dl>
+							<h3>Papers</h3>
+							<ul class="research-list">
+								<li>Walker et al. (2024), <a class="research-link" href="https://iopscience.iop.org/article/10.3847/2515-5172/ad79f1" target="_blank" rel="noopener"><em>A Strong Lensing Model of RCS1 J0224&minus;0002.5</em></a>, RNAAS 8, 229 (first author)</li>
+								<li>Navarre et al. (2023), <a class="research-link" href="https://arxiv.org/abs/2312.02336" target="_blank" rel="noopener"><em>Resolving Clumpy vs. Extended Ly-&alpha; In Strongly Lensed, High-Redshift Ly-&alpha; Emitters</em></a>, arXiv:2312.02336</li>
+								<li>Khullar et al. (2024), <a class="research-link" href="https://ui.adsabs.harvard.edu/abs/2024ApJ...963...44K/abstract" target="_blank" rel="noopener">ApJ 963, 44</a></li>
+							</ul>
+							<h3>Presentations</h3>
+							<ul class="research-list">
+								<li><a class="research-link" href="https://ui.adsabs.harvard.edu/abs/2023AAS...24117402W/abstract" target="_blank" rel="noopener">Poster, 241st AAS meeting (2023)</a></li>
+								<li><a class="research-link" href="presentations/Physics391LensingPresentation.pdf" target="_blank" rel="noopener">Class Presentation</a></li>
+								<li><a class="research-link" href="presentations/UndergraduateResearchMeeting.pdf" target="_blank" rel="noopener">Undergraduate Research Meeting Presentation</a></li>
+							</ul>
+						</aside>
 				</div>
-				
-				<div id="presentations">
-					<div class="inner">
-						<h2>Presentations</h2>
-						<p>
-							<u><a style="font: inherit; font-size: inherit; color: rgb(13, 163, 201)" href="https://ui.adsabs.harvard.edu/abs/2023AAS...24117402W/abstract" >American Astronomical Society Poster Abstract</a></u>
-							<br>
-							<u><a style="font: inherit; font-size: inherit; color: rgb(13, 163, 201)" href="presentations/Physics391LensingPresentation.pdf" >Class Presentation</a></u>
-							<br>
-							<u><a style="font: inherit; font-size: inherit; color: rgb(13, 163, 201)" href="presentations/UndergraduateResearchMeeting.pdf" >Undergraduate Research Meeting Presentation</a></u>
-						</p>
-					</div>
-				</div>
+				<footer class="research-actions">
+						<a class="research-button" href="Ryan_Walker_CV.pdf" target="_blank" rel="noopener">View my full CV</a>
+				</footer>
+			</article>
 
-
-		<!-- Contact -->
-		<section id="contact" class="main style3 secondary">
-			<div class="content">
-				<header>
-					<h2>Contact me!</h2>
-					<p>Feel free to contact me with any inquires you may have and <br> I will do my best to respond in a timely manner. <br>
-						<a style="color:green" href="mailto:astrorya@umich.edu">Click here to send me an email.</a> <br>
-						In case the link doesn't work, my email is <strong>astrorya (at) umich (dot) edu</strong>.
-					</p>
-				</header>
-			</div>
+			<nav class="research-pager" aria-label="Other research projects">
+				<a class="research-pager-prev" href="trojans.html"><span>Previous project</span>Asteroid Stability</a>
+				<a class="research-pager-next" href="xraylightcurves.html"><span>Next project</span>X-ray Light Curves</a>
+			</nav>
 		</section>
 
+		<!-- Contact -->
+			<section id="contact" class="main style3 secondary">
+				<div class="content">
+					<header>
+						<h2>Contact me!</h2>
+						<p>Feel free to contact me with any inquiries you may have and <br> I will do my best to respond in a timely manner. <br>
+							<a style="color:green" href="mailto:astrorya@umich.edu">Click here to send me an email.</a> <br>
+							In case the link doesn't work, my email is <strong>astrorya (at) umich (dot) edu</strong>.
+						</p>
+					</header>
+				</div>
+			</section>
+
 		<!-- Footer -->
-		<footer id="footer">
+			<footer id="footer">
 
-			<!-- Icons -->
-				<ul class="icons">
-					<li><a href="https://www.instagram.com/astrorya/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-					<li><a href="https://www.linkedin.com/in/astrorya" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-					<li><a href="https://orcid.org/0000-0001-5424-3698" class="icon brands fa-orcid"><span class="label">ORCiD</span></a></li>
-				</ul>
+				<!-- Icons -->
+					<ul class="icons">
+						<li><a href="https://www.instagram.com/astrorya/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="https://www.linkedin.com/in/astrorya" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a href="https://orcid.org/0000-0001-5424-3698" class="icon brands fa-orcid"><span class="label">ORCiD</span></a></li>
+					</ul>
 
-			<!-- Menu -->
-				<ul class="menu">
-					<li>&copy; Ryan Walker</li><li>Design: <a href="https://html5up.net">HTML5 UP</a><a> (edited)</a></li>
-				</ul>
+				<!-- Menu -->
+					<ul class="menu">
+						<li>&copy; Ryan Walker</li><li>Design: <a href="https://html5up.net">HTML5 UP</a><a> (edited)</a></li>
+					</ul>
 
-		</footer>
+			</footer>
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>

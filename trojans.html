@@ -6,19 +6,16 @@
 -->
 <html>
 	<head>
-		
 		<!-- Google tag (gtag.js) -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-QTHGJQB20J"></script>
 		<script>
 		window.dataLayer = window.dataLayer || [];
 		function gtag(){dataLayer.push(arguments);}
 		gtag('js', new Date());
-
 		gtag('config', 'G-QTHGJQB20J');
 		</script>
 
-
-		<title>Ryan Walker</title>
+		<title>Asteroid Stability | Ryan Walker</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -26,23 +23,23 @@
 	</head>
 	<body class="is-preload">
 
-		<!-- new header -->
+		<!-- Header -->
 			<header id="header">
 				<h1>Ryan Walker</h1>
 				<nav class="navbar">
 					<ul>
 						<li><a href="index.html#intro">Home</a></li>
 						<li><a href="index.html#one">Who I Am</a></li>
-
 						<li>
 							<a href="research.html">Research</a>
 							<ul>
-								<li><a href="BCG_ML_SPT.html">Machine Learning</a></li>
-								<li><a href="lensing.html">Gravitational Lensing</a></li>
-								<li><a href="photz.html">Photometric Redshifts</a></li>
-								<li><a href="xraylightcurves.html">X-ray Light Curves</a></li>
-								<li><a href="trojans.html">Asteroid Stability</a></li>
+								<li><a href="deblending.html">Deblending Galaxies</a></li>
+								<li><a href="BCG_ML_SPT.html">ML with Galaxy Clusters</a></li>
 								<li><a href="solar.html">Solar Imaging</a></li>
+								<li><a href="photz.html">Photometric Redshifts</a></li>
+								<li><a href="trojans.html">Asteroid Stability</a></li>
+								<li><a href="lensing.html">Gravitational Lensing</a></li>
+								<li><a href="xraylightcurves.html">X-ray Light Curves</a></li>
 							</ul>
 						</li>
 						<li>
@@ -56,82 +53,112 @@
 				</nav>
 			</header>
 
-			<!-- Main -->
-				<div id="main">
-					<div class="inner">
-						<h2>Jupiter Trojan Research</h2>
+		<!-- Main -->
+		<section class="research-page">
+			<header class="research-hero">
+				<p class="research-kicker"><a href="research.html">Research</a></p>
+				<h1>Asteroid orbital stability (Trojans and Hildas)</h1>
+			</header>
 
-						<video class="fit-video" controls playsinline preload="metadata">
-							<source src="images/videos/PolymeleOccultation.mp4" type="video/mp4">
-						</video>
-
-						<!-- <span class="image2 main"><img src="images/videos/PolymeleOccultation.mp4" alt="" /></span> -->
-						<p><strong>The above video is a short snippet of the occultation of a star by the L4 Jupiter Trojan, 15094 Polymele. Polymele will be visited
-							by the Lucy spacecraft in 2027.
-						</strong></p>
-
-						<p>In late 2022, I was presented with a volunteer opportunity unlike any other. Working with the Southwest Research Institute (SwRI)
-							and the National Aeronautics and Space Administration (NASA), the project involved traveling to Longmont, Colorado, to practice
-							setting up a telescope and imaging equipment to observe and collect data on a stellar occultation by a Jupiter Trojan that the
-							Lucy spacecraft is visiting. Specifically, we observed Polymele and (as we now know) its natural satellite, Shaun, on February 4th, 2023.
-							As part of the largest organized occultation event in history, about 200 of us practiced setting up the equipment for nearly a
-							week before packing all the equipment and our belongings and driving to the nearest clear skies that were in the occultation path.
-							This volunteer work has led to co-authorship of an upcoming paper on the analysis of the data collected on the occultation.
-							For now, some of the work and results can be viewed <u><a style="font: inherit; font-size: inherit; color: rgb(13, 163, 201)" href="https://baas.aas.org/pub/2023n8i107p05/release/1" >here</a></u>.
-							<br><br>
-							From this project, I also met Professor David Gerdes at the University of Michigan, as he was the local coordinator for the Michigan
-							group of volunteers, and he offered to include a 1 credit mini-course alongside the volunteer work. In this course, I learned how to
-							create simulated orbital objects based on covariance matrices, and used this to learn how to design a survey for a project such as
-							the Lucy spacecraft mission (Jupiter Trojans). During this mini-course, I also studied the stability of Jupiter Trojans and based my
-							final project on studying the stability of Hildas in the solar system and the potential for adding a Hilda asteroid to the Lucy mission.
-							At the end of the semester, me and my fellow Michigan volunteers that helped with the project presented at the University of Michigan
-							Department of Astronomy’s 2023 Spring Research Symposium.
-							<br><br>
-							<a style="font: inherit; font-size: inherit" href="Ryan_Walker_CV.pdf"><strong>Click here to view my full CV.</strong></a>
-							<br><br>
-						</p>
+			<article class="research-card">
+				<figure class="research-media research-media-video">
+					<video controls playsinline preload="metadata" poster="images/research/trojans/PolymeleOccultation_poster.jpg">
+						<source src="images/research/trojans/PolymeleOccultation.mp4" type="video/mp4">
+					</video>
+					<figcaption>The above video is a short snippet of the occultation of a star by the L4 Jupiter Trojan, 15094 Polymele. Polymele will be visited by the Lucy spacecraft in 2027.</figcaption>
+				</figure>
+				<div class="research-body">
+					<div class="research-text">
+							<p class="research-lead">
+								In late 2022, I was presented with a volunteer opportunity unlike any other. Working with the Southwest Research Institute
+								(SwRI) and the National Aeronautics and Space Administration (NASA), the project involved traveling to Longmont, Colorado,
+								to practice setting up a telescope and imaging equipment to observe and collect data on a stellar occultation by a Jupiter
+								Trojan that the Lucy spacecraft is visiting. Specifically, we observed Polymele and (as we now know) its natural
+								satellite, Shaun, on February 4th, 2023.
+							</p>
+							<p>
+								As part of the largest organized occultation event in history, about 200 of us practiced setting up the equipment for
+								nearly a week before packing all the equipment and our belongings and driving to the nearest clear skies that were in the
+								occultation path. This volunteer work has led to co-authorship of an upcoming paper on the analysis of the data collected
+								on the occultation. For now, some of the work and results can be viewed <a class="research-link"
+								href="https://baas.aas.org/pub/2023n8i107p05/release/1" target="_blank" rel="noopener">here</a>.
+							</p>
+							<p>
+								From this project, I also met Professor David Gerdes at the University of Michigan, as he was the local coordinator for
+								the Michigan group of volunteers, and he offered to include a 1 credit mini-course alongside the volunteer work. In this
+								course, I learned how to create simulated orbital objects based on covariance matrices, and used this to learn how to
+								design a survey for a project such as the Lucy spacecraft mission (Jupiter Trojans). During this mini-course, I also
+								studied the stability of Jupiter Trojans and based my final project on studying the stability of Hildas in the solar
+								system and the potential for adding a Hilda asteroid to the Lucy mission.
+							</p>
+							<p>
+								At the end of the semester, me and my fellow Michigan volunteers that helped with the project presented at the University
+								of Michigan Department of Astronomy’s 2023 Spring Research Symposium.
+							</p>
 					</div>
+						<aside class="astro-specs research-details">
+							<h3>Project details</h3>
+							<dl>
+								<dt>Advisor</dt><dd>Prof. David Gerdes (local coordinator and mini-course)</dd>
+								<dt>Institution</dt><dd>University of Michigan, with the Southwest Research Institute (SwRI) and NASA</dd>
+								<dt>When</dt><dd>January 2023 &ndash; April 2023</dd>
+								<dt>Target</dt><dd>Lucy mission target 15094 Polymele and its satellite, Shaun</dd>
+								<dt>Data</dt><dd>Stellar occultation of February 4th, 2023 (UT), observed by about 200 volunteers</dd>
+								<dt>Tools</dt><dd>Python, n-body simulations, matplotlib, astropy</dd>
+								<dt>Outcome</dt><dd>Co-authorship of an upcoming paper on the occultation data</dd>
+							</dl>
+							<h3>Presentations</h3>
+							<ul class="research-list">
+								<li><a class="research-link" href="presentations/ShaunTrojansPoster.pdf" target="_blank" rel="noopener">University of Michigan Department of Astronomy 2023 Spring Research Symposium</a></li>
+							</ul>
+							<h3>Links</h3>
+							<ul class="research-list">
+								<li>Levison et al. (2023), <a class="research-link" href="https://www.hou.usra.edu/meetings/acm2023/pdf/2184.pdf" target="_blank" rel="noopener"><em>Interpreting the Stellar Occultations of (15094) Polymele &ndash; a Lucy Target</em></a>, Asteroids, Comets, Meteors 2023, #2184</li>
+								<li><a class="research-link" href="https://baas.aas.org/pub/2023n8i107p05/release/1" target="_blank" rel="noopener">Early results (BAAS)</a></li>
+								<li><a class="research-link" href="https://lucy.swri.edu/occ/predictions/20230204Polymele" target="_blank" rel="noopener">SwRI prediction page for this occultation</a></li>
+							</ul>
+						</aside>
 				</div>
-				
-				<div id="presentations">
-					<div class="inner">
-						<h2>Presentations</h2>
-						<p>
-							<u><a style="font: inherit; font-size: inherit; color: rgb(13, 163, 201)" href="presentations/ShaunTrojansPoster.pdf" >University of Michigan Department of Astronomy 2023 Spring Research Symposium</a></u>
-						</p>
-					</div>
-				</div>
+				<footer class="research-actions">
+						<a class="research-button" href="Ryan_Walker_CV.pdf" target="_blank" rel="noopener">View my full CV</a>
+				</footer>
+			</article>
 
-
-		<!-- Contact -->
-		<section id="contact" class="main style3 secondary">
-			<div class="content">
-				<header>
-					<h2>Contact me!</h2>
-					<p>Feel free to contact me with any inquires you may have and <br> I will do my best to respond in a timely manner. <br>
-						<a style="color:green" href="mailto:astrorya@umich.edu">Click here to send me an email.</a> <br>
-						In case the link doesn't work, my email is <strong>astrorya (at) umich (dot) edu</strong>.
-					</p>
-				</header>
-			</div>
+			<nav class="research-pager" aria-label="Other research projects">
+				<a class="research-pager-prev" href="photz.html"><span>Previous project</span>Photometric Redshifts</a>
+				<a class="research-pager-next" href="lensing.html"><span>Next project</span>Gravitational Lensing</a>
+			</nav>
 		</section>
 
-	<!-- Footer -->
-		<footer id="footer">
+		<!-- Contact -->
+			<section id="contact" class="main style3 secondary">
+				<div class="content">
+					<header>
+						<h2>Contact me!</h2>
+						<p>Feel free to contact me with any inquiries you may have and <br> I will do my best to respond in a timely manner. <br>
+							<a style="color:green" href="mailto:astrorya@umich.edu">Click here to send me an email.</a> <br>
+							In case the link doesn't work, my email is <strong>astrorya (at) umich (dot) edu</strong>.
+						</p>
+					</header>
+				</div>
+			</section>
 
-			<!-- Icons -->
-				<ul class="icons">
-					<li><a href="https://www.instagram.com/astrorya/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-					<li><a href="https://www.linkedin.com/in/astrorya" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-					<li><a href="https://orcid.org/0000-0001-5424-3698" class="icon brands fa-orcid"><span class="label">ORCiD</span></a></li>
-				</ul>
+		<!-- Footer -->
+			<footer id="footer">
 
-			<!-- Menu -->
-				<ul class="menu">
-					<li>&copy; Ryan Walker</li><li>Design: <a href="https://html5up.net">HTML5 UP</a><a> (edited)</a></li>
-				</ul>
+				<!-- Icons -->
+					<ul class="icons">
+						<li><a href="https://www.instagram.com/astrorya/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="https://www.linkedin.com/in/astrorya" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+						<li><a href="https://orcid.org/0000-0001-5424-3698" class="icon brands fa-orcid"><span class="label">ORCiD</span></a></li>
+					</ul>
 
-		</footer>
+				<!-- Menu -->
+					<ul class="menu">
+						<li>&copy; Ryan Walker</li><li>Design: <a href="https://html5up.net">HTML5 UP</a><a> (edited)</a></li>
+					</ul>
+
+			</footer>
 
 		<!-- Scripts -->
 			<script src="assets/js/jquery.min.js"></script>

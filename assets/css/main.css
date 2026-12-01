@@ -2316,7 +2316,7 @@ input, select, textarea {
 /* Intro */
 
 	#intro {
-		background: url("images/overlay.png"), url("../../images/newsummermw.jpg");
+		background: url("images/overlay.png"), url("../../images/backgrounds/newsummermw.jpg");
 		background-size: 256px 256px, cover;
 		background-attachment: fixed, fixed;
 		background-position: top left, bottom center;
@@ -2326,7 +2326,7 @@ input, select, textarea {
 /* One */
 
 	#one {
-		background: url("images/overlay.png"), url("../../images/FinalImageAndro.jpg");
+		background: url("images/overlay.png"), url("../../images/backgrounds/FinalImageAndro.jpg");
 		background-size: 256px 256px, cover;
 		background-attachment: fixed, fixed;
 		background-position: top left, center center;
@@ -2335,7 +2335,7 @@ input, select, textarea {
 /* Two */
 
 	#two {
-		background: url("images/overlay.png"), url("../../images/NGC5033_final.jpg");
+		background: url("images/overlay.png"), url("../../images/backgrounds/NGC5033_final.jpg");
 		background-size: 256px 256px, cover;
 		background-attachment: fixed, fixed;
 		background-position: top left, center center;
@@ -2383,41 +2383,6 @@ input, select, textarea {
 
 		}
 
-/* research */
-#research {
-	background: url("images/overlay.png"), url("../../images/Research_page.jpg");
-	background-size: 256px 256px, cover;
-	background-attachment: fixed, fixed;
-	background-position: top left, bottom center;
-	background-repeat: repeat, no-repeat;
-}
-
-/* photz */
-#photz {
-	background: url("images/overlay.png"), url("../../images/NGC5033_final.jpg");
-	background-size: 256px 256px, cover;
-	background-attachment: fixed, fixed;
-	background-position: center, center;
-	background-repeat: repeat, no-repeat;
-}
-
-/* lensing */
-#lensing {
-	background: url("images/overlay.png"), url("../../images/FinalImagedark.jpg");
-	background-size: 256px 256px, cover;
-	background-attachment: fixed, fixed;
-	background-position: top left, center center;
-}
-
-/* machine learning */
-#machinelearning {
-	background: url("images/overlay.png"), url("../../images/Research_page.jpg");
-	background-size: 256px 256px, cover;
-	background-attachment: fixed, fixed;
-	background-position: top left, bottom center;
-	background-repeat: repeat, no-repeat;
-}
-
 .navbar {
 	background-color: #ffffff;
 	position: static;
@@ -2452,6 +2417,7 @@ input, select, textarea {
 	position: absolute;
 	top: 100%;
 	width: 43%;
+	padding-left: 1.5%;
 	padding-right: 1.5%;
 	display: none;
 	text-align: center;
@@ -2462,6 +2428,21 @@ input, select, textarea {
 
 .navbar ul ul li {
 	display: block;
+}
+
+/* Let dropdown entries grow to fit text that wraps onto two lines,
+   while single-line entries stay 3em tall (1.5em line + 2 x 0.75em padding). */
+@media screen and (min-width: 1001px) {
+	.navbar ul ul li {
+		height: auto;
+	}
+
+	#header nav ul ul li a {
+		height: auto;
+		line-height: 1.5em;
+		padding-top: 0.75em;
+		padding-bottom: 0.75em;
+	}
 }
 
 .navbar li:hover ul {
@@ -2487,39 +2468,814 @@ input, select, textarea {
 	font-size: 30px;
 }
 
-/* Media that should never be wider than the page */
-video.fit-video {
-	display: block;
-	width: auto;
-	max-width: 100%;
-	height: auto;
-	margin: 0 auto 2em auto;
+/* ---------- Astrophotography gallery ---------- */
+.astro-gallery {
+	background: radial-gradient(ellipse at top, #1c2530 0%, #0d1014 60%) #0d1014;
+	color: #c9d1d9;
+	padding: 4em 2em 5em 2em;
 }
 
-/* Astrophotography page feature image */
-.construction-notice {
-	font-size: 2.5em;
-	line-height: 1.2;
-	text-align: center;
-	margin: 1em 1em 0.75em 1em;
+	.astro-gallery-header {
+		text-align: center;
+		margin: 0 auto 3em auto;
+		max-width: 40em;
+	}
+
+		.astro-gallery-header h1 {
+			color: #ffffff;
+			font-size: 3em;
+			line-height: 1.15;
+			font-weight: 900;
+			letter-spacing: -0.03em;
+			margin: 0 0 0.35em 0;
+		}
+
+		.astro-gallery-header h1::after {
+			content: "";
+			display: block;
+			width: 3em;
+			height: 3px;
+			margin: 0.4em auto 0 auto;
+			background: #98c593;
+			border-radius: 3px;
+		}
+
+		.astro-gallery-header p {
+			margin: 0;
+			font-size: 0.85em;
+			color: #8b96a1;
+		}
+
+.astro-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+	gap: 1.75em;
+	max-width: 1600px;
+	margin: 0 auto;
 }
 
-.photo-feature {
-	max-width: 1200px;
-	margin: 0 auto 3em auto;
-	padding: 0 2em;
-	text-align: center;
+/* Card */
+.astro-entry {
+	display: flex;
+	flex-direction: column;
+	background: #161b21;
+	border: solid 1px rgba(255, 255, 255, 0.06);
+	border-radius: 10px;
+	overflow: hidden;
+	cursor: pointer;
+	margin: 14px 14px 0 0; /* room for the stacked-card edges */
+	box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.35);
+	transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-	.photo-feature img {
+	.astro-entry:hover,
+	.astro-entry:focus-within {
+		transform: translateY(-4px);
+		border-color: rgba(152, 197, 147, 0.5);
+		box-shadow: 0 1em 2.5em rgba(0, 0, 0, 0.55);
+	}
+
+	.astro-entry .astro-image {
 		display: block;
-		width: 100%;
-		height: auto;
+		position: relative;
+		aspect-ratio: 3 / 2;
+		overflow: hidden;
+		background: #000;
+		border-bottom: 0;
+		outline: 0;
 	}
 
-	.photo-feature .desc {
-		padding: 1em 0 0 0;
+		.astro-entry .astro-image img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			transition: transform 0.6s ease;
+		}
+
+		.astro-entry:hover .astro-image img {
+			transform: scale(1.05);
+		}
+
+		/* "View details" hint on hover */
+		.astro-entry .astro-image::after {
+			content: "View details";
+			position: absolute;
+			left: 50%;
+			bottom: 1em;
+			transform: translate(-50%, 0.5em);
+			padding: 0.2em 1em;
+			border-radius: 2em;
+			background: rgba(13, 16, 20, 0.75);
+			color: #ffffff;
+			font-size: 0.7em;
+			letter-spacing: 0.08em;
+			text-transform: uppercase;
+			opacity: 0;
+			transition: opacity 0.25s ease, transform 0.25s ease;
+		}
+
+		.astro-entry:hover .astro-image::after,
+		.astro-entry .astro-image:focus-visible::after {
+			opacity: 1;
+			transform: translate(-50%, 0);
+		}
+
+	.astro-entry .astro-info {
+		padding: 1em 1.25em 1.25em 1.25em;
 	}
+
+	/* Cards show a short preview of the caption; the full text is in the viewer */
+	.astro-entry .astro-caption {
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 4;
+		line-clamp: 4;
+		overflow: hidden;
+		font-size: 0.8em;
+		line-height: 1.55;
+	}
+
+		.astro-entry .astro-caption h2 {
+			color: #ffffff;
+			font-size: 1.3em;
+			line-height: 1.3;
+			letter-spacing: -0.01em;
+			padding: 0;
+			margin: 0 0 0.3em 0;
+		}
+
+		.astro-entry .astro-caption p {
+			margin: 0;
+		}
+
+	.astro-entry .astro-specs,
+	.astro-entry figcaption {
+		display: none;
+	}
+
+	/* Only the first photo of an object is shown on its card */
+	.astro-photo {
+		margin: 0;
+	}
+
+		.astro-entry .astro-photo + .astro-photo {
+			display: none;
+		}
+
+	/* Objects with several photos are drawn as a stack of cards */
+	.astro-entry.is-stack {
+		box-shadow:
+			7px -7px 0 -1px #1d232a,
+			7px -7px 0 0 rgba(255, 255, 255, 0.1),
+			14px -14px 0 -2px #181d23,
+			14px -14px 0 -1px rgba(255, 255, 255, 0.07),
+			0 0.5em 1.5em rgba(0, 0, 0, 0.35);
+	}
+
+		.astro-entry.is-stack:hover,
+		.astro-entry.is-stack:focus-within {
+			box-shadow:
+				9px -9px 0 -1px #1d232a,
+				9px -9px 0 0 rgba(152, 197, 147, 0.35),
+				18px -18px 0 -2px #181d23,
+				18px -18px 0 -1px rgba(152, 197, 147, 0.2),
+				0 1em 2.5em rgba(0, 0, 0, 0.55);
+		}
+
+	.astro-count {
+		position: absolute;
+		top: 0.75em;
+		right: 0.75em;
+		z-index: 1;
+		padding: 0.15em 0.8em;
+		border-radius: 2em;
+		background: rgba(13, 16, 20, 0.75);
+		color: #ffffff;
+		font-size: 0.65em;
+		letter-spacing: 0.05em;
+		pointer-events: none;
+	}
+
+		.astro-count::before {
+			content: "\29C9";
+			margin-right: 0.45em;
+			color: #98c593;
+		}
+
+/* Small "chips" with key specs on each card (added by astro-gallery.js) */
+.astro-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4em;
+	list-style: none;
+	margin: 0.9em 0 0 0;
+	padding: 0;
+	font-size: 0.65em;
+	line-height: 1.4;
+}
+
+	.astro-chips li {
+		padding: 0.25em 0.8em;
+		border-radius: 2em;
+		background: rgba(152, 197, 147, 0.12);
+		color: #b5d8b1;
+		border: solid 1px rgba(152, 197, 147, 0.25);
+	}
+
+/* Specs panel (shown in the viewer) */
+.astro-specs {
+	background: rgba(255, 255, 255, 0.04);
+	border-left: solid 3px #98c593;
+	border-radius: 0 6px 6px 0;
+	padding: 1em 1.25em;
+	font-size: 0.75em;
+	line-height: 1.5;
+}
+
+	.astro-specs h3 {
+		color: #ffffff;
+		font-size: 0.9em;
+		text-transform: uppercase;
+		letter-spacing: 0.12em;
+		margin: 0 0 0.75em 0;
+	}
+
+	.astro-specs dl {
+		display: grid;
+		grid-template-columns: auto minmax(0, 1fr);
+		column-gap: 1em;
+		row-gap: 0.4em;
+		margin: 0;
+	}
+
+	.astro-specs dt {
+		font-weight: 700;
+		color: #8b96a1;
+		white-space: nowrap;
+	}
+
+	.astro-specs dd {
+		margin: 0;
+	}
+
+/* ---------- Full-size viewer ---------- */
+body.astro-viewer-open {
+	overflow: hidden;
+}
+
+.astro-viewer {
+	width: min(1400px, 94vw);
+	max-width: none;
+	max-height: 94vh;
+	padding: 0;
+	border: solid 1px rgba(255, 255, 255, 0.08);
+	border-radius: 10px;
+	background: #10141a;
+	color: #c9d1d9;
+	overflow: auto;
+	box-shadow: 0 2em 5em rgba(0, 0, 0, 0.6);
+}
+
+	.astro-viewer::backdrop {
+		background: rgba(5, 7, 10, 0.88);
+		backdrop-filter: blur(4px);
+	}
+
+	.astro-viewer-image {
+		position: relative;
+		background: #000;
+	}
+
+		.astro-viewer-image img {
+			display: block;
+			width: 100%;
+			max-height: 72vh;
+			object-fit: contain;
+		}
+
+	.astro-viewer-info {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 17em;
+		gap: 2em;
+		align-items: start;
+		padding: 1.5em 2em 2em 2em;
+	}
+
+		.astro-viewer-info .astro-caption h2 {
+			color: #ffffff;
+			font-size: 1.6em;
+			line-height: 1.25;
+			padding: 0;
+			margin: 0 0 0.5em 0;
+		}
+
+		.astro-viewer-info .astro-caption p {
+			font-size: 0.85em;
+			line-height: 1.7;
+			margin: 0 0 1em 0;
+		}
+
+		.astro-viewer-info .astro-photo-note {
+			color: #98c593;
+			font-size: 0.8em;
+			font-style: italic;
+			margin: -0.25em 0 0.75em 0;
+		}
+
+		.astro-viewer-info .astro-specs-empty {
+			margin: 0;
+			color: #8b96a1;
+			font-style: italic;
+		}
+
+		.astro-viewer-info .astro-full-link {
+			font-size: 0.75em;
+			color: #98c593;
+			border-bottom: 0;
+		}
+
+	/* Viewer buttons (reset the site's big green button style) */
+	.astro-viewer button {
+		position: absolute;
+		height: 2.5em;
+		width: 2.5em;
+		line-height: 2.5em;
+		padding: 0;
+		border-radius: 50%;
+		background: rgba(13, 16, 20, 0.65);
+		color: #ffffff;
+		font-size: 1em;
+		z-index: 1;
+		transition: background-color 0.2s ease;
+	}
+
+		.astro-viewer button:hover {
+			background: rgba(152, 197, 147, 0.85);
+		}
+
+	.astro-viewer-close {
+		top: 0.75em;
+		right: 0.75em;
+	}
+
+	.astro-viewer-prev,
+	.astro-viewer-next {
+		top: 50%;
+		transform: translateY(-50%);
+	}
+
+	.astro-viewer-prev {
+		left: 0.75em;
+	}
+
+	.astro-viewer-next {
+		right: 0.75em;
+	}
+
+	/* Thumbnail strip for objects with several photos */
+	.astro-viewer-strip {
+		display: flex;
+		gap: 0.6em;
+		overflow-x: auto;
+		padding: 0.75em 2em 0 2em;
+	}
+
+		.astro-viewer-strip:empty {
+			display: none;
+		}
+
+		.astro-viewer .astro-viewer-strip button {
+			position: relative;
+			flex: 0 0 auto;
+			width: 6.5em;
+			height: 4.3em;
+			line-height: normal;
+			padding: 0;
+			border-radius: 6px;
+			overflow: hidden;
+			background: #000;
+			border: solid 2px transparent;
+			opacity: 0.55;
+			transition: opacity 0.2s ease, border-color 0.2s ease;
+		}
+
+			.astro-viewer .astro-viewer-strip button:hover {
+				background: #000;
+				opacity: 0.9;
+			}
+
+			.astro-viewer .astro-viewer-strip button.is-active {
+				opacity: 1;
+				border-color: #98c593;
+			}
+
+			.astro-viewer-strip img {
+				display: block;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+
+	.astro-viewer-counter {
+		position: absolute;
+		left: 1em;
+		top: 0.9em;
+		padding: 0 0.8em;
+		border-radius: 2em;
+		background: rgba(13, 16, 20, 0.65);
+		color: #ffffff;
+		font-size: 0.65em;
+		letter-spacing: 0.08em;
+	}
+
+/* Research overview page (research.html) */
+#research {
+	background: url("images/overlay.png"), url("../../images/backgrounds/Research_page.jpg");
+	background-size: 256px 256px, cover;
+	background-attachment: fixed, fixed;
+	background-position: top left, bottom center;
+	background-repeat: repeat, no-repeat;
+}
+
+/* The theme gives every p/ul/dl 3em side padding; gallery text blocks size themselves. */
+.astro-gallery p,
+.astro-gallery ul,
+.astro-gallery dl,
+.astro-viewer p,
+.astro-viewer ul,
+.astro-viewer dl {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+/* ---------- Research pages (same look as the gallery) ---------- */
+.research-page {
+	background: radial-gradient(ellipse at top, #1c2530 0%, #0d1014 60%) #0d1014;
+	color: #c9d1d9;
+	padding: 4em 2em 5em 2em;
+	min-height: calc(100vh - 3em);
+}
+
+	.research-page p,
+	.research-page ul,
+	.research-page dl {
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.research-page a {
+		border-bottom: 0;
+	}
+
+	.research-hero {
+		text-align: center;
+		max-width: 46em;
+		margin: 0 auto 2.5em auto;
+	}
+
+		.research-hero h1 {
+			color: #ffffff;
+			font-size: 3em;
+			line-height: 1.15;
+			font-weight: 900;
+			letter-spacing: -0.03em;
+			margin: 0 0 0.35em 0;
+		}
+
+		.research-hero h1::after {
+			content: "";
+			display: block;
+			width: 3em;
+			height: 3px;
+			margin: 0.4em auto 0 auto;
+			background: #98c593;
+			border-radius: 3px;
+		}
+
+		.research-hero p {
+			margin: 0;
+			font-size: 0.85em;
+			color: #8b96a1;
+		}
+
+		.research-hero .research-kicker {
+			margin: 0 0 0.6em 0;
+			font-size: 0.7em;
+			text-transform: uppercase;
+			letter-spacing: 0.15em;
+		}
+
+			.research-kicker a {
+				color: #98c593;
+			}
+
+			.research-kicker a::before {
+				content: "\2190\00a0";
+			}
+
+/* Project card */
+.research-card {
+	max-width: 1100px;
+	margin: 0 auto;
+	background: #161b21;
+	border: solid 1px rgba(255, 255, 255, 0.06);
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.35);
+}
+
+	.research-media {
+		margin: 0;
+		background: #000;
+	}
+
+		.research-media img {
+			display: block;
+			width: 100%;
+			height: auto;
+			max-height: 70vh;
+			object-fit: contain;
+		}
+
+		.research-media-video {
+			padding-top: 1.5em;
+		}
+
+			.research-media-video video {
+				display: block;
+				max-width: 100%;
+				height: auto;
+				margin: 0 auto 1.5em auto;
+				border-radius: 4px;
+			}
+
+		.research-media figcaption {
+			padding: 0.9em 2.25em;
+			background: #12161b;
+			border-top: solid 1px rgba(255, 255, 255, 0.06);
+			color: #8b96a1;
+			font-size: 0.75em;
+			line-height: 1.6;
+			font-style: italic;
+		}
+
+	.research-body {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 19em;
+		gap: 2.5em;
+		align-items: start;
+		padding: 2em 2.25em;
+	}
+
+		.research-text p {
+			font-size: 0.85em;
+			line-height: 1.75;
+			margin: 0 0 1.1em 0;
+		}
+
+			.research-text p.research-lead {
+				font-size: 0.95em;
+				color: #e6ebf0;
+			}
+
+		.research-link {
+			color: #98c593;
+			border-bottom: dotted 1px rgba(152, 197, 147, 0.5) !important;
+		}
+
+			.research-link:hover {
+				color: #ffffff !important;
+				border-bottom-color: #ffffff !important;
+			}
+
+		.research-details h3 + dl,
+		.research-details h3 + ul,
+		.research-details h3 + p {
+			margin-top: 0;
+		}
+
+		.research-details * + h3 {
+			margin-top: 1.4em;
+		}
+
+		.research-list {
+			list-style: none;
+			margin: 0;
+		}
+
+			.research-list li {
+				position: relative;
+				padding: 0.25em 0 0.25em 1em;
+			}
+
+			.research-list li::before {
+				content: "\203A";
+				position: absolute;
+				left: 0;
+				color: #98c593;
+			}
+
+	.research-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75em;
+		padding: 0 2.25em 2em 2.25em;
+	}
+
+/* Pill buttons */
+.research-button {
+	display: inline-block;
+	padding: 0.6em 1.5em;
+	border-radius: 2em;
+	background: #98c593;
+	color: #0d1014;
+	font-size: 0.75em;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	line-height: 1.4;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+	.research-button:hover {
+		background: #b5d8b1;
+		color: #0d1014 !important;
+	}
+
+	.research-button-ghost {
+		background: transparent;
+		color: #98c593;
+		box-shadow: inset 0 0 0 1px rgba(152, 197, 147, 0.5);
+	}
+
+		.research-button-ghost:hover {
+			background: rgba(152, 197, 147, 0.15);
+			color: #ffffff !important;
+		}
+
+/* Previous / next project */
+.research-pager {
+	display: flex;
+	gap: 1em;
+	max-width: 1100px;
+	margin: 2em auto 0 auto;
+}
+
+	.research-pager a {
+		flex: 1 1 0;
+		padding: 1em 1.25em;
+		background: #161b21;
+		border: solid 1px rgba(255, 255, 255, 0.06);
+		border-radius: 10px;
+		color: #ffffff;
+		font-size: 0.85em;
+		font-weight: 700;
+		line-height: 1.4;
+		transition: transform 0.25s ease, border-color 0.25s ease;
+	}
+
+		.research-pager a:hover {
+			transform: translateY(-3px);
+			border-color: rgba(152, 197, 147, 0.5);
+			color: #ffffff !important;
+		}
+
+		.research-pager span {
+			display: block;
+			margin-bottom: 0.2em;
+			color: #8b96a1;
+			font-size: 0.75em;
+			font-weight: 400;
+			letter-spacing: 0.1em;
+			text-transform: uppercase;
+		}
+
+		.research-pager span::before {
+			content: "\2190\00a0";
+		}
+
+	.research-pager .research-pager-next {
+		text-align: right;
+	}
+
+		.research-pager-next span::before {
+			content: none;
+		}
+
+		.research-pager-next span::after {
+			content: "\00a0\2192";
+		}
+
+/* Research overview grid */
+.research-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+	gap: 1.75em;
+	max-width: 1300px;
+	margin: 0 auto;
+}
+
+.research-tile {
+	display: flex;
+	flex-direction: column;
+	background: #161b21;
+	border: solid 1px rgba(255, 255, 255, 0.06);
+	border-radius: 10px;
+	overflow: hidden;
+	color: inherit;
+	box-shadow: 0 0.5em 1.5em rgba(0, 0, 0, 0.35);
+	transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+	.research-tile:hover,
+	.research-tile:focus-visible {
+		transform: translateY(-4px);
+		border-color: rgba(152, 197, 147, 0.5);
+		box-shadow: 0 1em 2.5em rgba(0, 0, 0, 0.55);
+		color: inherit !important;
+	}
+
+	.research-tile-media {
+		aspect-ratio: 16 / 9;
+		overflow: hidden;
+		background: #000;
+	}
+
+		.research-tile-media img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			transition: transform 0.6s ease;
+		}
+
+		.research-tile:hover .research-tile-media img {
+			transform: scale(1.05);
+		}
+
+	/* Tiles without a picture get a small starfield */
+	.research-tile-placeholder {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background:
+			radial-gradient(1px 1px at 12% 22%, rgba(255, 255, 255, 0.8), transparent),
+			radial-gradient(1px 1px at 68% 14%, rgba(255, 255, 255, 0.6), transparent),
+			radial-gradient(1.5px 1.5px at 84% 62%, rgba(255, 255, 255, 0.7), transparent),
+			radial-gradient(1px 1px at 32% 78%, rgba(255, 255, 255, 0.5), transparent),
+			radial-gradient(1px 1px at 52% 44%, rgba(255, 255, 255, 0.4), transparent),
+			radial-gradient(1px 1px at 90% 88%, rgba(255, 255, 255, 0.5), transparent),
+			radial-gradient(circle at 25% 20%, rgba(152, 197, 147, 0.22), transparent 55%),
+			radial-gradient(circle at 85% 95%, rgba(90, 130, 210, 0.25), transparent 50%),
+			#0f1419;
+	}
+
+		.research-tile-placeholder span {
+			padding: 0 1em;
+			color: rgba(255, 255, 255, 0.85);
+			font-size: 1.3em;
+			font-weight: 900;
+			letter-spacing: -0.02em;
+			text-align: center;
+			transition: transform 0.6s ease;
+		}
+
+		.research-tile:hover .research-tile-placeholder span {
+			transform: scale(1.05);
+		}
+
+	.research-tile-body {
+		padding: 1.1em 1.25em 1.4em 1.25em;
+	}
+
+		.research-tile-body .research-tile-meta {
+			margin: 0 0 0.4em 0;
+			color: #98c593;
+			font-size: 0.62em;
+			letter-spacing: 0.12em;
+			text-transform: uppercase;
+		}
+
+		.research-tile-body h2 {
+			color: #ffffff;
+			font-size: 1.15em;
+			line-height: 1.3;
+			letter-spacing: -0.01em;
+			padding: 0;
+			margin: 0 0 0.4em 0;
+		}
+
+		.research-tile-body p {
+			margin: 0;
+			color: #aab4be;
+			font-size: 0.78em;
+			line-height: 1.6;
+		}
+
+.research-page .research-overview-actions {
+	text-align: center;
+	margin: 3em 0 0 0;
+}
 
 /* Mobile nav toggle (added by main.js) */
 #nav-toggle {
@@ -2691,32 +3447,73 @@ video.fit-video {
 		padding-right: 0;
 	}
 
-	.image2.main {
-		padding: 0;
+	.astro-gallery {
+		padding: 2.5em 1em 3em 1em;
 	}
 
-	#main .inner,
-	#presentations .inner {
+	.astro-gallery-header h1 {
+		font-size: 2em;
+	}
+
+	.astro-grid {
+		gap: 1.25em;
+	}
+
+	.astro-viewer {
+		width: 100vw;
+		max-height: 100vh;
+		border-radius: 0;
+	}
+
+	.astro-viewer-info {
+		grid-template-columns: 1fr;
+		gap: 1em;
+		padding: 1.25em 1em 1.5em 1em;
+	}
+
+	.astro-viewer-strip {
+		padding: 0.75em 1em 0 1em;
+	}
+
+	.research-page {
+		padding: 2.5em 1em 3em 1em;
+	}
+
+	.research-hero h1 {
+		font-size: 2em;
+	}
+
+	.research-body {
+		grid-template-columns: 1fr;
+		gap: 1.5em;
+		padding: 1.5em 1.25em;
+	}
+
+	.research-media figcaption {
+		padding: 0.8em 1.25em;
+	}
+
+	.research-actions {
+		padding: 0 1.25em 1.5em 1.25em;
+	}
+
+	.research-pager {
+		flex-direction: column;
+	}
+
+	.research-grid {
+		gap: 1.25em;
+	}
+
+	/* Research overview page (research.html) */
+	#main .inner {
 		padding-left: 1em;
 		padding-right: 1em;
 	}
 
-		#main .inner h2,
-		#presentations .inner h2 {
+		#main .inner h2 {
 			padding-left: 0;
 		}
-
-	.construction-notice {
-		font-size: 1.6em;
-	}
-
-	.photo-feature {
-		padding: 0 1em;
-	}
-
-	.main.style1 h2 {
-		font-size: 2.5em;
-	}
 
 	#research h3 {
 		margin-left: 0 !important;
@@ -2724,6 +3521,10 @@ video.fit-video {
 
 	#research p a {
 		margin-left: 0 !important;
+	}
+
+	.main.style1 h2 {
+		font-size: 2.5em;
 	}
 
 }
